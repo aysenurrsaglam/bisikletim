@@ -1,0 +1,409 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "node/4755241723",
+   "properties": {
+    "amenity": "bicycle_parking"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1852564,
+     38.4653408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8181673599",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "covered": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.2118464,
+     38.4505034
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8181675056",
+   "properties": {
+    "amenity": "bicycle_parking"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.209301,
+     38.4496871
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9919017808",
+   "properties": {
+    "amenity": "bicycle_parking"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0773145,
+     38.4802222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9919018286",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "capacity": "5",
+    "covered": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0940978,
+     38.4652041
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10024780195",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "12",
+    "covered": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1310047,
+     38.423275
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10024780196",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1316638,
+     38.4245175
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10795016709",
+   "properties": {
+    "amenity": "bicycle_parking"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.8982926,
+     38.533382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11046808081",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "28",
+    "covered": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0325202,
+     38.4131643
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11091576131",
+   "properties": {
+    "amenity": "bicycle_repair_station"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1426086,
+     38.4297281
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766209501",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "28"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.044124,
+     38.5601413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766211802",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "28"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0458377,
+     38.5076593
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766233101",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "8"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0531787,
+     38.4991776
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766235901",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0633718,
+     38.4913334
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766235902",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "18"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0900812,
+     38.4749982
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766247901",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0965598,
+     38.4679938
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766275601",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "48"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1050757,
+     38.4593264
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766283501",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1149226,
+     38.4577102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766295501",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "20"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1217495,
+     38.4607165
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766296901",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "16"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1290552,
+     38.4649009
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766304501",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "10",
+    "covered": "partial"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1641155,
+     38.4638522
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766305801",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1720937,
+     38.4503994
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12766319401",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "stands",
+    "capacity": "10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1685853,
+     38.4341924
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13299666901",
+   "properties": {
+    "amenity": "bicycle_parking"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1807177,
+     38.4373629
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13299667001",
+   "properties": {
+    "amenity": "bicycle_parking"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1803601,
+     38.4420601
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13364450330",
+   "properties": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "building",
+    "covered": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0973115,
+     38.4523795
+    ]
+   }
+  }
+ ]
+}
